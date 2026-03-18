@@ -1,0 +1,20 @@
+Top, hier is een korte pitch van ongeveer 1 tot 2 minuten, precies volgens je 4 punten.
+
+Wat heb je gebouwd? (10 sec)
+Ik heb een fullstack takenapp gebouwd met Laravel API en Flutter frontend.
+Gebruikers kunnen registreren/inloggen, taken ophalen, nieuwe taken toevoegen, zoeken/filteren en status aanpassen tussen pending en completed.
+
+Welke feature is het meest belangrijk? (20 sec)
+De belangrijkste feature is de complete flow van auth plus taakbeheer.
+Na inloggen zie je direct je eigen taken, je kunt filteren op status en categorie, zoeken op titel, en met een klik taken afvinken als completed. Dat laat zien dat backend en frontend echt samenwerken.
+
+Welke bug/probleem kostte je tijd en hoe heb je het gefixt? (30 sec)
+De grootste bug was dat registreren op web niet werkte door een verkeerde API-host.
+De app gebruikte 10.0.2.2, wat goed is voor Android emulator, maar niet voor Chrome.
+Ik heb een platform-afhankelijke base URL toegevoegd: web gebruikt 127.0.0.1 en Android 10.0.2.2.
+Daarna had ik nog een compile-fout door een importconflict met Category; dat heb ik opgelost door gerichte imports en expliciete typing in de dropdown.
+Resultaat: registreren werkt stabiel en de app compileert clean.
+
+Wat zou je als volgende willen bouwen? (10 sec)
+Als volgende stap wil ik offline caching toevoegen met synchronisatie, plus push notificaties/deep links.
+Daarmee wordt de app production-waardiger en scoor ik extra punten op betrouwbaarheid en UX.
